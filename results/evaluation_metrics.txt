@@ -1,0 +1,18 @@
+K-NEAREST NEIGHBORS (KNN) EVALUATION SUMMARY
+==================================================
+Accuracy:    0.7468
+Precision:   0.6667
+Recall:      0.5556
+Specificity: 0.8500
+F1-Score:    0.6061
+ROC-AUC:     0.8078
+
+Classification Report:
+              precision    recall  f1-score   support
+
+Non-Diabetic       0.78      0.85      0.81       100
+    Diabetic       0.67      0.56      0.61        54
+
+    accuracy                           0.75       154
+   macro avg       0.72      0.70      0.71       154
+weighted avg       0.74      0.75      0.74       154
